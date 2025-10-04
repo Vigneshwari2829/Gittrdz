@@ -58,6 +58,8 @@ function box (){
     console.log(c);
 }
 box();
+console.log(hi);
+
 
 
 

@@ -55,12 +55,80 @@ g++=10;
 
 console.log(g);*/
 
-let a=10;
+/*let a=10;
 
 a++;
 a--;
 
+console.log(a);//
+
+let s=50;
+let s1=20;
+
+console.log(s+s1);
+console.log(s-s1);
+console.log(s*s1);
+console.log(s/s1);
+console.log(s%s1);
+console.log(s**s1);
+console.log(s++);
+console.log(s--);*/
+
+/*let a=10;
+
+a+=20;
+
 console.log(a);
+
+let b=20;
+b-=10;
+console.log(b);
+
+let c=30;
+c*=30;
+
+console.log(c);
+
+let d=10;
+d/=5;
+
+console.log(d);
+
+let e=10;
+
+e%=10;
+
+console.log(e);
+
+let f=20;
+f**=20;
+
+console.log(f);
+
+let z=10;
+z ++ = 20;
+console.log(z);*/
+
+class ac {() {"Blue print"}
+};
+
+console.log(ac);
+
+let los=10;
+let str=20;
+
+console.log(los==str);
+
+
+
+
+
+
+
+
+
+
+
 
 
 
