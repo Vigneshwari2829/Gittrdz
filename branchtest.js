@@ -1,2 +1,2 @@
-let a ="vigneshwari";
+let a ="vigneshwary";
 console.log(a);
